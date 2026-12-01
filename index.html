@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Тимур Арзыев | Сайт-визитка</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="home">
+        <div class="container">
+            <nav>
+                <a class="logo" href="#home">TA</a>
+                <button id="menu-button" aria-expanded="false" aria-controls="menu">Меню</button>
+                <ul id="menu">
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#about">Об авторе</a></li>
+                    <li><a href="#works">Работы</a></li>
+                    <li><a href="#process">Процесс</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="intro">
+                <div class="laptop" aria-hidden="true">
+                    <div class="screen"><div class="screen-top">● ● ●</div><pre>const developer = {
+  name: 'Timur',
+  skills: ['HTML', 'CSS', 'JS'],
+  goal: 'Create websites'
+};
+<span>// My portfolio</span></pre><b>&lt;/&gt;</b></div>
+                    <div class="keyboard"></div>
+                </div>
+                <div class="intro-text">
+                    <h1>Дизайн и верстка</h1>
+                    <p>Привет! Меня зовут Тимур Арзыев. Я учусь в колледже, занимаюсь веб-разработкой и создаю сайты для бизнеса и спортивных команд.</p>
+                    <a class="button" href="#contacts">Написать мне</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+        <section class="section center" id="about">
+            <h2>Обо мне</h2>
+            <p class="description">Мне нравится создавать сайты с нуля, продумывать внешний вид и делать их удобными. Сейчас я изучаю JavaScript и развиваю свои навыки в веб-разработке.</p>
+        </section>
+        <section class="facts"><div class="container fact-list">
+            <div><b>&lt;/&gt;</b><span>HTML<br><small>Верстка</small></span></div>
+            <div><b>#</b><span>CSS<br><small>Дизайн</small></span></div>
+            <div><b>JS</b><span>JavaScript<br><small>Функции</small></span></div>
+            <div><b>Git</b><span>GitHub<br><small>Проекты</small></span></div>
+            <div><b>UI</b><span>Figma<br><small>Макеты</small></span></div>
+            <div><b>AI</b><span>ИИ<br><small>Инструменты</small></span></div>
+        </div></section>
+        <section class="section"><div class="container skills">
+            <div class="skill-list"><h2>Мои навыки</h2>
+                <p>HTML / CSS</p><div class="bar"><span style="width:75%"></span></div>
+                <p>JavaScript</p><div class="bar"><span style="width:55%"></span></div>
+                <p>Дизайн сайтов</p><div class="bar"><span style="width:65%"></span></div>
+            </div>
+            <div class="profile"><div>TA</div><strong>Тимур Арзыев</strong><small>Студент и веб-разработчик</small></div>
+        </div></section>
+        <section class="section center gray" id="process"><div class="container">
+            <h2>Как я работаю</h2>
+            <p class="description">Сначала изучаю задачу и делаю макет. Затем верстаю страницы, добавляю функции и проверяю сайт на разных устройствах.</p>
+            <div class="process-preview">
+                <pre aria-hidden="true">&lt;main&gt;
+    &lt;section class="project"&gt;
+        &lt;h2&gt;My new project&lt;/h2&gt;
+        &lt;p&gt;Design and development&lt;/p&gt;
+    &lt;/section&gt;
+&lt;/main&gt;</pre>
+                <button id="play" aria-expanded="false" aria-controls="steps" aria-label="Показать этапы работы">▶</button>
+                <div id="steps" hidden><h3>Этапы работы</h3><p>1. Обсуждение задачи</p><p>2. Создание макета</p><p>3. Верстка и разработка</p><p>4. Проверка и публикация</p></div>
+            </div>
+        </div></section>
+        <section id="works"><h2 class="center work-title">Мои работы</h2><div class="gallery">
+            <a class="project blue" href="https://zenit-alanya.vercel.app/" target="_blank" rel="noopener"><div class="mini"><small>ФУТБОЛЬНАЯ ШКОЛА</small><strong>ЗЕНИТ<br>АЛАНИЯ</strong><div class="field"></div></div><span>Зенит Алания ↗</span></a>
+            <a class="project dark" href="https://sayti-ai.site/" target="_blank" rel="noopener"><div class="mini"><small>WEB DEVELOPMENT</small><strong>Сайты для бизнеса</strong><div class="lines"></div></div><span>Сайты и ИИ ↗</span></a>
+            <a class="project green" href="https://fpsport.ru/" target="_blank" rel="noopener"><div class="mini"><small>SPORT PROJECT</small><strong>FP SPORT</strong><div class="field"></div></div><span>FP Sport ↗</span></a>
+            <a class="project beige" href="https://polymath-eia.com/" target="_blank" rel="noopener"><div class="mini"><small>WEB PROJECT</small><strong>Polymath</strong><div class="lines"></div></div><span>Polymath ↗</span></a>
+        </div></section>
+        <section class="section gray center" id="contacts"><div class="container">
+            <h2>Хотите веб-сайт?</h2><p class="description">Если у вас есть идея сайта или вопрос, напишите мне. Буду рад обсудить ваш проект.</p>
+            <form id="contact-form"><div class="form-row"><input name="name" placeholder="Ваше имя" aria-label="Ваше имя" maxlength="80" required><input name="email" type="email" placeholder="Ваш e-mail" aria-label="Ваш e-mail" maxlength="150" required></div><textarea name="message" placeholder="Сообщение" aria-label="Сообщение" rows="6" maxlength="2000" required></textarea><button class="button" type="submit">Отправить</button><p id="status" role="status"></p></form>
+            <a class="contact-link" href="https://www.instagram.com/timur.webstudio/">Связаться в Instagram</a>
+        </div></section>
+    </main>
+    <footer><div class="container footer-content"><div><strong>Тимур Арзыев</strong><p>2026. Сайт-визитка</p></div><div><a href="https://github.com/timaarzic">GitHub</a><a href="https://www.instagram.com/timur.webstudio/">Instagram</a></div></div></footer>
+</body>
+</html>
